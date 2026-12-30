@@ -2,6 +2,10 @@
 
 **S1 Teknik Komputer · Universitas Telkom**
 
+## Repositori UTS dan UAS
+
+Kedua proyek tersimpan di organisasi GitHub **[telkom-ml-kelompok-11-2026](https://github.com/telkom-ml-kelompok-11-2026)**. Untuk memeriksa kode, laporan, dan riwayat pengerjaan kelompok, buka [repositori UTS](https://github.com/telkom-ml-kelompok-11-2026/UTS-ML-KELOMPOK-11) atau [repositori UAS](https://github.com/telkom-ml-kelompok-11-2026/UAS-ML-KELOMPOK-11).
+
 Proyek UAS ini membahas tiga keputusan bisnis yang dapat dibantu dengan pembelajaran mesin. Kami menentukan prioritas pemeriksaan pembayaran, meramalkan penjualan tiap cabang, dan mengelompokkan pelanggan untuk menguji penawaran yang sesuai.
 
 **[Laporan UAS](laporan.pdf)** · [Notebook ketiga tugas](code/UAS_Kelompok_11.ipynb) · [Panduan menjalankan kode](code/README.md#satu-perintah-untuk-seluruh-hasil-kelompok) · [Kontribusi anggota](kontribusi.md)
@@ -36,7 +40,3 @@ Setiap segmen mendapat satu usulan tindakan untuk diuji. Misalnya, pelanggan yan
 |---|---|---|
 | [Muhammad Habibie Rabbani](https://github.com/mhabibier) | `101032300005` | Audit data dan fitur deteksi penipuan, pengujian kebocoran data, agregasi pelanggan, RFM, PCA, UMAP, serta integrasi notebook dan laporan. |
 | [Azmi Aziz syah Putra](https://github.com/Son0fGuilliman) | `101032300216` | Model akhir deteksi penipuan, peramalan penjualan, pengelompokan dan validasi segmen, serta integrasi hasil dan laporan. |
-
-## Repositori UTS dan UAS
-
-Kedua proyek tersimpan di organisasi GitHub **[telkom-ml-kelompok-11-2026](https://github.com/telkom-ml-kelompok-11-2026)**. Untuk memeriksa kode, laporan, dan riwayat pengerjaan kelompok, buka [repositori UTS](https://github.com/telkom-ml-kelompok-11-2026/UTS-ML-KELOMPOK-11) atau [repositori UAS](https://github.com/telkom-ml-kelompok-11-2026/UAS-ML-KELOMPOK-11).
